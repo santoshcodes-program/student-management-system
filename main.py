@@ -16,7 +16,7 @@ def menu():
 
 while True:
     menu()
-    choice = input("Enter choice: ")
+    choice = input("Enter choice:")
 
     if choice == "1":
         name = input("Student Name: ")
