@@ -22,18 +22,18 @@ while True:
         name = input("Student Name: ")
         email = input("Student Email: ")
         student.add_student(name, email)
-        print("✅ Student added")
+        print("Student added")
 
     elif choice == "2":
         cname = input("Course Name: ")
         course.add_course(cname)
-        print("✅ Course added")
+        print("Course added")
 
     elif choice == "3":
         sid = int(input("Student ID: "))
         cid = int(input("Course ID: "))
         enrollment.enroll_student(sid, cid)
-        print("✅ Student enrolled")
+        print("Student enrolled")
 
     elif choice == "4":
         print(student.get_all_students())
